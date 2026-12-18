@@ -1,0 +1,17 @@
+"a" = (/turf,/area)
+"b" = (/obj/Equipment/Shirts/T_Shirt,/turf,/area)
+"c" = (/obj/Equipment/Pants/Pants,/turf,/area)
+"d" = (/obj/Equipment/Shirts/Shirt,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaabaaaaa
+aaacadaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+"}
