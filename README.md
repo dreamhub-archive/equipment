@@ -17,7 +17,7 @@ A reference implementation rather than a game — there is one map and no object
 | **Contents** | 1 source file · 1 map · 5 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/equipment
+https://atomixentertainment.org/equipment
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
